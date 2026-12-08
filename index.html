@@ -1,15 +1,1921 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Pharmacy India | Buy Medicines from India's Trusted Medicine Store: 1mg.com</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-    <h1>
-        Hello Praveen Rajput
-    
-    </h1>
-    my-first-project
+<body id="top">
+  <!-- Pure CSS Sticky Callback Bar Toggle -->
+  <input type="checkbox" id="close-callback-bar" class="sr-only" />
+  <!-- Pure CSS Mobile Menu Toggle -->
+  <input type="checkbox" id="mobile-nav-toggle" class="sr-only" />
+
+  <!-- ==================== 1. THREE-TIER SITE HEADER ==================== -->
+  <header class="site-header">
+    <!-- Tier 1: Primary Navigation Bar -->
+    <div class="header-tier-1">
+      <div class="page-container header-tier-1-inner">
+        <div class="header-left-group">
+          <!-- Mobile Hamburger Trigger -->
+          <label for="mobile-nav-toggle" class="mobile-menu-btn" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <!-- Brand Logo -->
+          <a href="#top" class="brand-logo" aria-label="Tata 1mg Home">
+            <svg viewBox="0 0 132 34" width="124" height="32" role="img" aria-label="TATA 1mg">
+              <rect x="0" y="3" width="44" height="28" rx="4" fill="#181a1f" />
+              <text x="22" y="22" text-anchor="middle" fill="#ffffff" font-family="Figtree, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">TATA</text>
+              <text x="52" y="24" fill="#181a1f" font-family="Figtree, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">1</text>
+              <text x="64" y="24" fill="#ff6f61" font-family="Figtree, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.4">mg</text>
+            </svg>
+          </a>
+
+          <!-- Main Navigation Links -->
+          <nav class="primary-nav" aria-label="Primary Services">
+            <a href="#medicines" class="nav-item active">MEDICINES</a>
+            <a href="#lab-tests" class="nav-item">LAB TESTS</a>
+            <a href="#consult" class="nav-item">CONSULT DOCTORS</a>
+            <a href="#cancer-care" class="nav-item">CANCER CARE</a>
+            <a href="#ayurveda" class="nav-item">AYURVEDA</a>
+            <a href="#partnerships" class="nav-item">PARTNERSHIPS</a>
+            <a href="#corporates" class="nav-item">CORPORATES</a>
+            <a href="#care-plan" class="nav-item nav-care-plan">
+              <span>CARE PLAN</span>
+              <span class="save-more-badge">SAVE MORE</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Right Utility Actions -->
+        <div class="header-utility">
+          <div class="auth-links">
+            <a href="#login">Login</a>
+            <span class="divider">|</span>
+            <a href="#signup">Sign Up</a>
+          </div>
+          <a href="#offers" class="utility-link">Offers</a>
+          <a href="#cart" class="cart-btn" aria-label="Shopping Cart">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="20" r="1.5" />
+              <circle cx="17" cy="20" r="1.5" />
+              <path d="M2 3h3l2.2 10.6a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.5L21 7H6" />
+            </svg>
+            <span class="cart-count">2</span>
+          </a>
+          <a href="#help" class="utility-link help-link">Need Help?</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer (Pure CSS) -->
+    <nav class="mobile-drawer" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-links">
+        <a href="#medicines" class="active">Medicines</a>
+        <a href="#lab-tests">Lab Tests</a>
+        <a href="#consult">Consult Doctors</a>
+        <a href="#cancer-care">Cancer Care</a>
+        <a href="#ayurveda">Ayurveda</a>
+        <a href="#care-plan">Care Plan <span class="save-more-badge">SAVE MORE</span></a>
+        <a href="#offers">Offers</a>
+        <a href="#help">Need Help?</a>
+      </div>
+    </nav>
+
+    <!-- Tier 2: Location, Search & Quick Order Bar -->
+    <div class="header-tier-2">
+      <div class="page-container container-fluid header-tier-2-inner">
+        <div class="search-location-group">
+          <!-- City Selector -->
+          <div class="location-box" role="group" aria-label="Delivery city">
+            <span class="loc-pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#626a7a" stroke-width="2">
+                <path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z" />
+                <circle cx="12" cy="10" r="2.3" />
+              </svg>
+            </span>
+            <input type="text" class="location-input" value="Gurgaon" aria-label="Enter Your City" />
+            <span class="loc-gps" aria-hidden="true" title="Detect location">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#414752" stroke-width="1.8">
+                <circle cx="12" cy="12" r="5" />
+                <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+                <circle cx="12" cy="12" r="1.5" fill="#414752" />
+              </svg>
+            </span>
+          </div>
+
+          <!-- Search Input -->
+          <form class="search-box" action="#search" role="search">
+            <input
+              type="search"
+              class="search-input"
+              placeholder="Search for Medicines and Health Products"
+              aria-label="Search for Medicines and Health Products"
+            />
+            <button type="submit" class="search-btn" aria-label="Search">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#414752" stroke-width="2">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+              </svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Quick Buy & CTA -->
+        <div class="quick-order-group">
+          <div class="quick-buy-note">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="#ff6f61" aria-hidden="true">
+              <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" />
+            </svg>
+            <span><strong>QUICK BUY!</strong> Get up to 25% off on medicines*</span>
+          </div>
+          <a href="#quick-order" class="btn-quick-order">Quick order</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tier 3: Category Dropdown Strip -->
+    <nav class="header-tier-3" aria-label="Product Categories">
+      <div class="page-container container-fluid category-nav-inner">
+        <div class="cat-dropdown">
+          <a href="#health-resource" class="cat-link">
+            <span>Health Resource Center</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#all-diseases">All Diseases</a>
+            <a href="#all-medicines">All Medicines</a>
+            <a href="#medicines-by-class">Medicines by Therapeutic Class</a>
+          </div>
+        </div>
+
+        <div class="cat-dropdown">
+          <a href="#winter-care" class="cat-link">
+            <span>Winter Care</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#cough-cold">Cough &amp; Cold</a>
+            <a href="#body-lotions">Winter Moisturizers</a>
+            <a href="#immunity">Immunity Boosters</a>
+          </div>
+        </div>
+
+        <div class="cat-dropdown">
+          <a href="#vitamins" class="cat-link">
+            <span>Vitamins &amp; Nutrition</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#multivitamins">Multivitamins</a>
+            <a href="#vitamin-d">Vitamin D &amp; Calcium</a>
+            <a href="#omega">Omega &amp; Fish Oil</a>
+            <a href="#protein">Protein Supplements</a>
+          </div>
+        </div>
+
+        <div class="cat-dropdown">
+          <a href="#fitness" class="cat-link">
+            <span>Fitness &amp; Health</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#weight-management">Weight Management</a>
+            <a href="#sports-nutrition">Sports Nutrition</a>
+            <a href="#sugar-substitutes">Sugar Substitutes</a>
+          </div>
+        </div>
+
+        <div class="cat-dropdown">
+          <a href="#personal-care" class="cat-link">
+            <span>Personal Care Products</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#skin-care">Skin Care</a>
+            <a href="#hair-care">Hair Care</a>
+            <a href="#oral-care">Oral Care</a>
+            <a href="#baby-care">Baby &amp; Mom Care</a>
+          </div>
+        </div>
+
+        <div class="cat-dropdown">
+          <a href="#devices" class="cat-link">
+            <span>Healthcare Devices</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#bp-monitors">BP Monitors</a>
+            <a href="#glucometers">Glucometers &amp; Strips</a>
+            <a href="#nebulizers">Nebulizers &amp; Thermometers</a>
+          </div>
+        </div>
+
+        <div class="cat-dropdown">
+          <a href="#ayurveda" class="cat-link">
+            <span>Ayurveda</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#chyawanprash">Chyawanprash</a>
+            <a href="#herbal-juices">Herbal Juices</a>
+            <a href="#ayurveda-brands">Top Ayurveda Brands</a>
+          </div>
+        </div>
+
+        <div class="cat-dropdown">
+          <a href="#homeopathy" class="cat-link">
+            <span>Homeopathy</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#homeo-dilutions">Dilutions &amp; Mother Tinctures</a>
+            <a href="#homeo-drops">Specialty Drops</a>
+          </div>
+        </div>
+
+        <div class="cat-dropdown">
+          <a href="#pet-care" class="cat-link">
+            <span>Pet Care</span>
+            <svg viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2.5 4.5 3.5 3 3.5-3" /></svg>
+          </a>
+          <div class="cat-menu">
+            <a href="#pet-nutrition">Pet Nutrition</a>
+            <a href="#pet-grooming">Pet Grooming &amp; Hygiene</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO BANNER CAROUSEL + STATIC PROMO ==================== -->
+    <section class="hero-section" aria-label="Featured Promotions">
+      <div class="page-container hero-grid">
+        <!-- Left: CSS-Only Radio-Tab Carousel -->
+        <div class="hero-carousel">
+          <input type="radio" name="hero-slide" id="slide-1" class="sr-only" checked />
+          <input type="radio" name="hero-slide" id="slide-2" class="sr-only" />
+          <input type="radio" name="hero-slide" id="slide-3" class="sr-only" />
+
+          <div class="hero-slides-viewport">
+            <div class="hero-slides-track">
+              <!-- Slide 1: Gut Health Self-Assessment -->
+              <article class="hero-slide hero-slide-gut">
+                <div class="gut-bubble-art" aria-hidden="true">
+                  <svg viewBox="0 0 140 120" width="132" height="112">
+                    <rect x="38" y="8" width="76" height="44" rx="12" fill="#f78da7" />
+                    <path d="M52 52 L44 64 L64 52 Z" fill="#f78da7" />
+                    <circle cx="62" cy="30" r="4" fill="#fff" />
+                    <circle cx="76" cy="30" r="4" fill="#fff" />
+                    <circle cx="90" cy="30" r="4" fill="#fff" />
+                    <rect x="38" y="60" width="84" height="48" rx="12" fill="#fff" stroke="#f7a84f" stroke-width="3" />
+                    <path d="M52 74 C64 68, 96 68, 108 74 C108 82, 52 82, 52 90 C52 98, 108 98, 108 98" fill="none" stroke="#f05a5b" stroke-width="5" stroke-linecap="round" />
+                  </svg>
+                  <div class="gut-caption">
+                    <small>Listen to your</small>
+                    <strong>Gut</strong>
+                  </div>
+                </div>
+
+                <div class="hero-slide-content">
+                  <h2 class="hero-coral-title">Not sure what your gut is telling you?</h2>
+                  <p class="hero-subcopy">Take a <strong>quick self-assessment</strong> to understand your gut health better</p>
+                  <a href="#gut-health" class="btn-hero-dark">Know more</a>
+                </div>
+
+                <div class="hero-illustration-right" aria-hidden="true">
+                  <svg viewBox="0 0 180 180" width="160" height="160">
+                    <circle cx="98" cy="95" r="72" fill="#ffe1e6" />
+                    <circle cx="92" cy="48" r="22" fill="#3b2621" />
+                    <circle cx="90" cy="52" r="17" fill="#c98562" />
+                    <path d="M76 42 Q90 30 106 42" fill="#3b2621" />
+                    <path d="M68 78 Q92 68 114 82 L118 128 Q92 134 66 128 Z" fill="#f3c623" />
+                    <path d="M70 128 L66 168 L116 168 L112 128 Z" fill="#1f2937" />
+                    <path d="M68 84 Q52 104 72 118" fill="none" stroke="#c98562" stroke-width="10" stroke-linecap="round" />
+                  </svg>
+                </div>
+              </article>
+
+              <!-- Slide 2: Tata 1mg Labs -->
+              <article class="hero-slide hero-slide-labs">
+                <div class="hero-slide-content">
+                  <span class="hero-pill">TATA 1mg LABS</span>
+                  <h2 class="hero-dark-title">Full Body Health Checkups</h2>
+                  <p class="hero-subcopy">Free home sample pickup • Reports in 24 hours • <strong>Up to 50% OFF</strong></p>
+                  <a href="#checkups" class="btn-hero-coral">Book Checkup Now</a>
+                </div>
+                <div class="hero-labs-graphic" aria-hidden="true">
+                  <svg viewBox="0 0 220 150" width="210" height="144">
+                    <rect x="20" y="18" width="180" height="114" rx="16" fill="#ffffff" opacity="0.9" />
+                    <rect x="44" y="42" width="18" height="66" rx="9" fill="#e6f4f1" stroke="#208376" stroke-width="2.5" />
+                    <rect x="44" y="72" width="18" height="36" rx="8" fill="#ff6f61" />
+                    <rect x="74" y="34" width="18" height="74" rx="9" fill="#e6f4f1" stroke="#208376" stroke-width="2.5" />
+                    <rect x="74" y="58" width="18" height="50" rx="8" fill="#208376" />
+                    <circle cx="144" cy="68" r="28" fill="#fef7ef" stroke="#f59e0b" stroke-width="2.5" />
+                    <path d="m134 68 7 7 14-14" fill="none" stroke="#208376" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                    <text x="144" y="114" text-anchor="middle" fill="#181a1f" font-family="Figtree, sans-serif" font-size="12" font-weight="700">100% SAFE</text>
+                  </svg>
+                </div>
+              </article>
+
+              <!-- Slide 3: Medicine Savings -->
+              <article class="hero-slide hero-slide-meds">
+                <div class="hero-slide-content">
+                  <span class="hero-pill">SUPER SAVER OFFER</span>
+                  <h2 class="hero-dark-title">Flat 25% OFF on Medicines</h2>
+                  <p class="hero-subcopy">Genuine medicines delivered safely to your doorstep. Use code: <strong>TATA25</strong></p>
+                  <a href="#super-saving" class="btn-hero-dark">Order Medicines</a>
+                </div>
+                <div class="hero-labs-graphic" aria-hidden="true">
+                  <svg viewBox="0 0 200 140" width="190" height="134">
+                    <rect x="24" y="20" width="66" height="96" rx="12" fill="#fff" stroke="#dde2eb" stroke-width="2" />
+                    <rect x="34" y="10" width="46" height="14" rx="4" fill="#ff6f61" />
+                    <rect x="36" y="42" width="42" height="36" rx="6" fill="#fff0ee" />
+                    <path d="M57 50v20M47 60h20" stroke="#ff6f61" stroke-width="4" stroke-linecap="round" />
+                    <rect x="108" y="40" width="68" height="68" rx="34" fill="#208376" />
+                    <text x="142" y="72" text-anchor="middle" fill="#fff" font-family="Figtree, sans-serif" font-size="18" font-weight="800">25%</text>
+                    <text x="142" y="90" text-anchor="middle" fill="#d1fae5" font-family="Figtree, sans-serif" font-size="11" font-weight="700">OFF</text>
+                  </svg>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Hero Controls Row (Arrows + Dots + Pause Visual) -->
+          <div class="hero-controls">
+            <div class="hero-arrow-pair">
+              <label for="slide-3" class="hero-arrow hero-prev prev-for-1" aria-label="Previous slide">&#10094;</label>
+              <label for="slide-1" class="hero-arrow hero-prev prev-for-2" aria-label="Previous slide">&#10094;</label>
+              <label for="slide-2" class="hero-arrow hero-prev prev-for-3" aria-label="Previous slide">&#10094;</label>
+
+              <label for="slide-2" class="hero-arrow hero-next next-for-1" aria-label="Next slide">&#10095;</label>
+              <label for="slide-3" class="hero-arrow hero-next next-for-2" aria-label="Next slide">&#10095;</label>
+              <label for="slide-1" class="hero-arrow hero-next next-for-3" aria-label="Next slide">&#10095;</label>
+            </div>
+
+            <div class="hero-dots" role="tablist" aria-label="Slide selector">
+              <label for="slide-1" class="dot dot-1" aria-label="Slide 1"></label>
+              <label for="slide-2" class="dot dot-2" aria-label="Slide 2"></label>
+              <label for="slide-3" class="dot dot-3" aria-label="Slide 3"></label>
+            </div>
+
+            <span class="hero-pause-badge" aria-hidden="true" title="Carousel indicator">
+              <span></span><span></span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Right: Static Air of Care Banner -->
+        <aside class="hero-side-banner">
+          <div class="side-banner-copy">
+            <div class="air-of-care-script">
+              <span class="air-top">Air of</span>
+              <span class="air-bottom">care</span>
+            </div>
+            <p>Everyday essentials for pollution care</p>
+            <a href="#popular-categories" class="btn-side-dark">Explore now</a>
+          </div>
+          <div class="side-banner-art" aria-hidden="true">
+            <svg viewBox="0 0 160 180" width="150" height="170">
+              <circle cx="95" cy="95" r="70" fill="rgba(255,255,255,0.08)" />
+              <circle cx="92" cy="54" r="21" fill="#1f1b18" />
+              <circle cx="90" cy="58" r="16" fill="#c98562" />
+              <path d="M52 175 C54 115, 70 96, 92 96 C114 96, 130 115, 134 175 Z" fill="#cbd5e1" />
+              <path d="M72 118 Q92 132 108 118" fill="none" stroke="#c98562" stroke-width="10" stroke-linecap="round" />
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 3. TAGLINE STRIP ==================== -->
+    <section class="tagline-strip">
+      <div class="page-container">
+        <h1>Tata 1mg: India's Leading Online Pharmacy &amp; Healthcare Platform</h1>
+      </div>
+    </section>
+
+    <!-- ==================== 4. CARE PLAN MEMBERSHIP BANNER ==================== -->
+    <section id="care-plan" class="care-plan-section">
+      <div class="page-container container-fluid">
+        <div class="care-plan-banner">
+          <div class="care-plan-avatar" aria-hidden="true">
+            <svg viewBox="0 0 96 68" width="96" height="68">
+              <circle cx="44" cy="24" r="14" fill="#d49674" />
+              <path d="M31 20 Q44 10 57 20" fill="#e5e7eb" />
+              <circle cx="39" cy="24" r="4" fill="none" stroke="#374151" stroke-width="1.4" />
+              <circle cx="49" cy="24" r="4" fill="none" stroke="#374151" stroke-width="1.4" />
+              <path d="M18 68 C22 44, 66 44, 70 68 Z" fill="#f97316" />
+              <path d="M62 44 L76 34" stroke="#d49674" stroke-width="6" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="care-plan-text">
+            <div class="care-plan-top">
+              <span class="care-plan-badge">Care Plan</span>
+              <span>now starting at ₹165 for 3 months</span>
+            </div>
+            <p class="care-plan-headline">Get extra 5% savings on your orders. Free shipping, same-day delivery and more.</p>
+            <p class="care-plan-sub">Become a member today!</p>
+          </div>
+          <a href="#care-plan-details" class="btn-care-plan">Know More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. POPULAR CATEGORIES ==================== -->
+    <section id="popular-categories" class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Popular categories</h2>
+            <span class="title-underline"></span>
+          </div>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row categories-row">
+            <a href="#cat-pollution" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="14" y="18" width="38" height="54" rx="6" fill="#0ea5e9" />
+                  <rect x="20" y="26" width="26" height="18" rx="3" fill="#fde047" />
+                  <rect x="46" y="14" width="32" height="58" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+                  <circle cx="62" cy="40" r="9" fill="#e2e8f0" />
+                </svg>
+                <span class="card-corner-tag tag-coral">Trending</span>
+              </div>
+              <p class="cat-name">Pollution Essentials</p>
+            </a>
+
+            <a href="#cat-vitamins" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="16" y="24" width="24" height="48" rx="5" fill="#1e3a8a" />
+                  <rect x="18" y="16" width="20" height="8" rx="2" fill="#94a3b8" />
+                  <rect x="44" y="18" width="30" height="54" rx="6" fill="#f59e0b" />
+                  <rect x="48" y="10" width="22" height="8" rx="2" fill="#ffffff" />
+                  <rect x="48" y="34" width="22" height="20" rx="3" fill="#ffffff" />
+                </svg>
+              </div>
+              <p class="cat-name">Vitamins &amp; Supplements</p>
+            </a>
+
+            <a href="#cat-homeopathy" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="18" y="28" width="22" height="44" rx="4" fill="#92400e" />
+                  <rect x="23" y="20" width="12" height="8" rx="2" fill="#1f2937" />
+                  <rect x="21" y="42" width="16" height="20" fill="#fef3c7" />
+                  <rect x="48" y="22" width="24" height="50" rx="4" fill="#1d4ed8" />
+                  <rect x="53" y="14" width="14" height="8" rx="2" fill="#ffffff" />
+                  <rect x="51" y="38" width="18" height="22" fill="#ffffff" />
+                </svg>
+              </div>
+              <p class="cat-name">Homeopathy</p>
+            </a>
+
+            <a href="#cat-protein" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="12" y="28" width="32" height="44" rx="4" fill="#e2e8f0" />
+                  <rect x="12" y="36" width="32" height="12" fill="#ef4444" />
+                  <rect x="46" y="14" width="32" height="58" rx="7" fill="#334155" />
+                  <rect x="50" y="8" width="24" height="8" rx="2" fill="#0f172a" />
+                  <text x="62" y="46" text-anchor="middle" fill="#fff" font-size="9" font-weight="800" font-family="Figtree, sans-serif">WHEY</text>
+                </svg>
+                <span class="card-corner-tag tag-coral">Best Seller</span>
+              </div>
+              <p class="cat-name">Protein Supplements</p>
+            </a>
+
+            <a href="#cat-devices" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="34" y="12" width="44" height="32" rx="5" fill="#1e293b" />
+                  <rect x="40" y="18" width="32" height="18" rx="2" fill="#38bdf8" />
+                  <rect x="16" y="32" width="44" height="44" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+                  <rect x="22" y="38" width="32" height="20" rx="3" fill="#e2e8f0" />
+                  <text x="38" y="52" text-anchor="middle" fill="#0f172a" font-size="9" font-weight="700">120/80</text>
+                </svg>
+              </div>
+              <p class="cat-name">Monitoring Devices</p>
+            </a>
+
+            <a href="#cat-sexual" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="14" y="20" width="34" height="52" rx="6" fill="#0284c7" />
+                  <text x="31" y="46" text-anchor="middle" fill="#fff" font-size="8" font-weight="800">AIR</text>
+                  <rect x="52" y="14" width="24" height="58" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" />
+                  <rect x="56" y="34" width="16" height="24" rx="3" fill="#ef4444" />
+                </svg>
+              </div>
+              <p class="cat-name">Sexual Wellness</p>
+            </a>
+
+            <a href="#cat-ayurveda" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="16" y="22" width="22" height="50" rx="4" fill="#d97706" />
+                  <rect x="42" y="18" width="34" height="54" rx="8" fill="#b91c1c" />
+                  <rect x="46" y="12" width="26" height="8" rx="2" fill="#f59e0b" />
+                  <circle cx="59" cy="46" r="11" fill="#fde047" />
+                </svg>
+              </div>
+              <p class="cat-name">Ayurvedic Wellness</p>
+            </a>
+
+            <a href="#cat-pet" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="18" y="16" width="38" height="56" rx="6" fill="#64748b" />
+                  <rect x="24" y="32" width="26" height="22" rx="4" fill="#f97316" />
+                  <rect x="54" y="28" width="22" height="44" rx="5" fill="#fde047" />
+                </svg>
+                <span class="card-corner-tag tag-coral">New</span>
+              </div>
+              <p class="cat-name">Pet Care</p>
+            </a>
+
+            <a href="#cat-diabetes" class="cat-card">
+              <div class="cat-thumb peach-bg">
+                <svg viewBox="0 0 90 90" width="76" height="76" aria-hidden="true">
+                  <rect x="18" y="20" width="30" height="52" rx="8" fill="#0f766e" />
+                  <rect x="24" y="28" width="18" height="16" rx="2" fill="#ccfbf1" />
+                  <rect x="52" y="26" width="24" height="46" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+                </svg>
+              </div>
+              <p class="cat-name">Diabetes Care</p>
+            </a>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. SHOP BY HEALTH CONCERNS ==================== -->
+    <section class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Shop by health concerns</h2>
+            <span class="title-underline"></span>
+          </div>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row categories-row">
+            <a href="#concern-diabetes" class="cat-card">
+              <div class="cat-thumb concern-amber">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <rect x="28" y="14" width="34" height="56" rx="10" fill="#1e3a8a" />
+                  <rect x="34" y="22" width="22" height="18" rx="3" fill="#e0f2fe" />
+                  <text x="45" y="34" text-anchor="middle" fill="#0f172a" font-size="9" font-weight="800">98</text>
+                  <path d="M45 70 v16" stroke="#fff" stroke-width="4" />
+                  <circle cx="45" cy="92" r="5" fill="#ef4444" />
+                </svg>
+              </div>
+              <p class="cat-name">Diabetes</p>
+            </a>
+
+            <a href="#concern-heart" class="cat-card">
+              <div class="cat-thumb concern-lavender">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <circle cx="45" cy="34" r="14" fill="#d49674" />
+                  <path d="M22 98 C24 62, 66 62, 68 98 Z" fill="#f1f5f9" />
+                  <path d="M45 78 C38 70, 28 74, 32 82 C36 88, 45 93, 45 93 C45 93, 54 88, 58 82 C62 74, 52 70, 45 78 Z" fill="#ef4444" />
+                </svg>
+              </div>
+              <p class="cat-name">Heart Care</p>
+            </a>
+
+            <a href="#concern-stomach" class="cat-card">
+              <div class="cat-thumb concern-mint">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <rect x="24" y="18" width="42" height="58" rx="12" fill="#e0f2fe" />
+                  <rect x="24" y="72" width="42" height="28" rx="4" fill="#3b82f6" />
+                  <path d="M32 52 Q45 44 58 52" fill="none" stroke="#d49674" stroke-width="7" stroke-linecap="round" />
+                </svg>
+              </div>
+              <p class="cat-name">Stomach Care</p>
+            </a>
+
+            <a href="#concern-liver" class="cat-card">
+              <div class="cat-thumb concern-peach">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <rect x="20" y="16" width="50" height="84" rx="14" fill="#f8fafc" />
+                  <path d="M30 56 C30 42, 62 42, 62 54 C62 66, 42 74, 30 68 Z" fill="#f59e0b" opacity="0.85" />
+                </svg>
+              </div>
+              <p class="cat-name">Liver Care</p>
+            </a>
+
+            <a href="#concern-bone" class="cat-card">
+              <div class="cat-thumb concern-pink">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <path d="M34 14 L56 14 L52 96 L38 96 Z" fill="#e2b49a" />
+                  <circle cx="45" cy="54" r="14" fill="#ef4444" opacity="0.35" />
+                  <path d="M45 26 v22 M45 60 v24" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.85" />
+                </svg>
+              </div>
+              <p class="cat-name">Bone, Joint &amp; Muscle Care</p>
+            </a>
+
+            <a href="#concern-kidney" class="cat-card">
+              <div class="cat-thumb concern-peach">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <rect x="22" y="18" width="46" height="82" rx="14" fill="#f1f5f9" />
+                  <circle cx="45" cy="70" r="16" fill="#ef4444" opacity="0.35" />
+                  <ellipse cx="36" cy="68" rx="6" ry="10" fill="#dc2626" />
+                  <ellipse cx="54" cy="68" rx="6" ry="10" fill="#dc2626" />
+                </svg>
+              </div>
+              <p class="cat-name">Kidney Care</p>
+            </a>
+
+            <a href="#concern-derma" class="cat-card">
+              <div class="cat-thumb concern-rose">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <circle cx="45" cy="48" r="24" fill="#d99b78" />
+                  <path d="M22 44 Q45 14 68 44" fill="#1e293b" />
+                  <ellipse cx="34" cy="54" rx="6" ry="3.5" fill="#ffffff" />
+                  <ellipse cx="56" cy="54" rx="6" ry="3.5" fill="#ffffff" />
+                  <path d="M38 62 Q45 68 52 62" fill="none" stroke="#7f1d1d" stroke-width="2.5" stroke-linecap="round" />
+                </svg>
+              </div>
+              <p class="cat-name">Derma Care</p>
+            </a>
+
+            <a href="#concern-respiratory" class="cat-card">
+              <div class="cat-thumb concern-sky">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <circle cx="45" cy="36" r="15" fill="#d99b78" />
+                  <path d="M22 98 C24 62, 66 62, 68 98 Z" fill="#fde047" />
+                  <ellipse cx="37" cy="78" rx="7" ry="11" fill="#38bdf8" opacity="0.8" />
+                  <ellipse cx="53" cy="78" rx="7" ry="11" fill="#38bdf8" opacity="0.8" />
+                </svg>
+              </div>
+              <p class="cat-name">Respiratory Care</p>
+            </a>
+
+            <a href="#concern-eye" class="cat-card">
+              <div class="cat-thumb concern-mint">
+                <svg viewBox="0 0 90 110" width="76" height="94" aria-hidden="true">
+                  <path d="M16 55 Q45 30 74 55 Q45 80 16 55 Z" fill="#ffffff" stroke="#208376" stroke-width="3" />
+                  <circle cx="45" cy="55" r="11" fill="#208376" />
+                  <circle cx="45" cy="55" r="5" fill="#0f172a" />
+                </svg>
+              </div>
+              <p class="cat-name">Eye Care</p>
+            </a>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. FULL BODY HEALTH CHECKUPS ==================== -->
+    <section id="lab-tests" class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Full body health checkups</h2>
+            <span class="title-underline"></span>
+          </div>
+          <a href="#all-checkups" class="btn-see-all">See all <span>&#10095;</span></a>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row lab-row">
+            <article class="lab-card">
+              <h3 class="lab-title">Comprehensive Gold Full Body Checkup</h3>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#181a1f" stroke-width="1.5" aria-hidden="true"><path d="M8 1.5 2.5 4v4c0 3.5 2.4 5.8 5.5 6.5 3.1-.7 5.5-3 5.5-6.5V4L8 1.5Z" /><path d="m5.8 8 1.6 1.6 3-3" /></svg>
+                  SAFE
+                </span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;2499</span>
+                <span class="price-mrp">&#8377;4998</span>
+                <span class="discount-pill">50% off</span>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <h3 class="lab-title">Good Health Silver Package</h3>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#181a1f" stroke-width="1.5" aria-hidden="true"><path d="M8 1.5 2.5 4v4c0 3.5 2.4 5.8 5.5 6.5 3.1-.7 5.5-3 5.5-6.5V4L8 1.5Z" /><path d="m5.8 8 1.6 1.6 3-3" /></svg>
+                  SAFE
+                </span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;749</span>
+                <span class="price-mrp">&#8377;1498</span>
+                <span class="discount-pill">50% off</span>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <h3 class="lab-title">Comprehensive Silver Full Body Checkup</h3>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#181a1f" stroke-width="1.5" aria-hidden="true"><path d="M8 1.5 2.5 4v4c0 3.5 2.4 5.8 5.5 6.5 3.1-.7 5.5-3 5.5-6.5V4L8 1.5Z" /><path d="m5.8 8 1.6 1.6 3-3" /></svg>
+                  SAFE
+                </span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;1949</span>
+                <span class="price-mrp">&#8377;3898</span>
+                <span class="discount-pill">50% off</span>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <h3 class="lab-title">Comprehensive Platinum Full Body Checkup</h3>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#181a1f" stroke-width="1.5" aria-hidden="true"><path d="M8 1.5 2.5 4v4c0 3.5 2.4 5.8 5.5 6.5 3.1-.7 5.5-3 5.5-6.5V4L8 1.5Z" /><path d="m5.8 8 1.6 1.6 3-3" /></svg>
+                  SAFE
+                </span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;3799</span>
+                <span class="price-mrp">&#8377;7598</span>
+                <span class="discount-pill">50% off</span>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <h3 class="lab-title">Women Wellness Advance Health Package</h3>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">
+                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="#181a1f" stroke-width="1.5" aria-hidden="true"><path d="M8 1.5 2.5 4v4c0 3.5 2.4 5.8 5.5 6.5 3.1-.7 5.5-3 5.5-6.5V4L8 1.5Z" /><path d="m5.8 8 1.6 1.6 3-3" /></svg>
+                  SAFE
+                </span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;1699</span>
+                <span class="price-mrp">&#8377;3398</span>
+                <span class="discount-pill">50% off</span>
+              </div>
+            </article>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. FEATURED BRANDS ==================== -->
+    <section class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Featured brands</h2>
+            <span class="title-underline"></span>
+          </div>
+          <a href="#all-brands" class="btn-see-all">See all <span>&#10095;</span></a>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row brands-row">
+            <a href="#brand-morepen" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-blue">Dr. Morepen</span></div>
+            </a>
+            <a href="#brand-dabur" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-dabur">Dabur</span></div>
+            </a>
+            <a href="#brand-wellbeing" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-black">W<small>WELLBEING</small></span></div>
+            </a>
+            <a href="#brand-cetaphil" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-cetaphil">Cetaphil</span></div>
+            </a>
+            <a href="#brand-goodcare" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-dark">GOODCARE</span></div>
+            </a>
+            <a href="#brand-himalaya" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-teal">Himalaya</span></div>
+            </a>
+            <a href="#brand-organic" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-green">ORGANIC<br />INDIA</span></div>
+            </a>
+            <a href="#brand-tejasya" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-gold">Tejasya</span></div>
+            </a>
+            <a href="#brand-tata1mg" class="brand-card">
+              <div class="brand-halo"><span class="brand-mark brand-coral">Tata 1mg</span></div>
+            </a>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. PERSONAL CARE ==================== -->
+    <section id="personal-care" class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Personal care</h2>
+            <span class="title-underline"></span>
+          </div>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row personal-row">
+            <a href="#pc-skin" class="poster-card poster-olive">
+              <span class="poster-label">Skin care</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="24" y="24" width="32" height="48" rx="6" fill="#fff" />
+                <rect x="34" y="12" width="12" height="12" rx="2" fill="#2563eb" />
+                <path d="M34 12 h16" stroke="#2563eb" stroke-width="4" stroke-linecap="round" />
+              </svg>
+            </a>
+
+            <a href="#pc-hair" class="poster-card poster-sage">
+              <span class="poster-label">Hair Care</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="18" y="30" width="20" height="42" rx="4" fill="#fff" />
+                <rect x="42" y="20" width="24" height="52" rx="6" fill="#0284c7" />
+                <rect x="48" y="12" width="12" height="8" rx="2" fill="#1e3a8a" />
+              </svg>
+            </a>
+
+            <a href="#pc-sexual" class="poster-card poster-orange">
+              <span class="poster-label">Sexual Wellness</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="20" y="24" width="40" height="48" rx="5" fill="#1e293b" />
+                <rect x="26" y="34" width="28" height="16" rx="2" fill="#f59e0b" />
+              </svg>
+            </a>
+
+            <a href="#pc-oral" class="poster-card poster-rose">
+              <span class="poster-label">Oral Care</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="18" y="24" width="24" height="48" rx="4" fill="#dc2626" />
+                <rect x="46" y="18" width="18" height="54" rx="4" fill="#2563eb" />
+              </svg>
+            </a>
+
+            <a href="#pc-elderly" class="poster-card poster-teal">
+              <span class="poster-label">Elderly Care</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="20" y="22" width="40" height="50" rx="6" fill="#ffffff" />
+                <rect x="26" y="28" width="28" height="16" rx="2" fill="#0ea5e9" />
+              </svg>
+            </a>
+
+            <a href="#pc-baby" class="poster-card poster-periwinkle">
+              <span class="poster-label">Baby Care</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="22" y="26" width="36" height="46" rx="10" fill="#ffffff" />
+                <rect x="30" y="16" width="20" height="10" rx="3" fill="#0d9488" />
+                <circle cx="40" cy="48" r="9" fill="#f472b6" />
+              </svg>
+            </a>
+
+            <a href="#pc-women" class="poster-card poster-pink">
+              <span class="poster-label">Women Care</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="18" y="24" width="24" height="48" rx="4" fill="#16a34a" />
+                <rect x="44" y="28" width="20" height="44" rx="5" fill="#ec4899" />
+              </svg>
+            </a>
+
+            <a href="#pc-men" class="poster-card poster-slate">
+              <span class="poster-label">Men Grooming</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="22" y="24" width="36" height="48" rx="6" fill="#0f172a" />
+                <rect x="32" y="16" width="16" height="8" rx="2" fill="#38bdf8" />
+              </svg>
+            </a>
+
+            <a href="#pc-pet" class="poster-card poster-amber">
+              <span class="poster-label">Pet Care</span>
+              <svg viewBox="0 0 80 80" width="66" height="66" aria-hidden="true">
+                <rect x="22" y="22" width="36" height="50" rx="6" fill="#f59e0b" />
+                <circle cx="40" cy="48" r="10" fill="#fff" />
+              </svg>
+            </a>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. PATHOLOGY TESTS ==================== -->
+    <section class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Pathology Tests | Up to 70% off</h2>
+            <span class="title-underline"></span>
+          </div>
+          <a href="#all-pathology" class="btn-see-all">See all <span>&#10095;</span></a>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row lab-row">
+            <article class="lab-card">
+              <h3 class="lab-title">CBC (Complete Blood Count)</h3>
+              <p class="lab-meta">Contains 21 tests</p>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">SAFE</span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;299</span>
+                <span class="price-mrp">&#8377;600</span>
+                <span class="discount-pill">50% off</span>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <h3 class="lab-title">Lipid Profile</h3>
+              <p class="lab-meta">Contains 8 tests</p>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">SAFE</span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;349</span>
+                <span class="price-mrp">&#8377;800</span>
+                <span class="discount-pill">56% off</span>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <h3 class="lab-title">Thyroid Profile Total (T3, T4, TSH)</h3>
+              <p class="lab-meta">Contains 3 tests</p>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">SAFE</span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;399</span>
+                <span class="price-mrp">&#8377;850</span>
+                <span class="discount-pill">53% off</span>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <h3 class="lab-title">HbA1c (Glycated Hemoglobin)</h3>
+              <p class="lab-meta">Contains 2 tests</p>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">SAFE</span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;319</span>
+                <span class="price-mrp">&#8377;650</span>
+                <span class="discount-pill">51% off</span>
+              </div>
+            </article>
+
+            <article class="lab-card">
+              <h3 class="lab-title">Liver Function Test (LFT)</h3>
+              <p class="lab-meta">Contains 11 tests</p>
+              <hr class="lab-divider" />
+              <div class="lab-provider-row">
+                <div class="lab-brand">
+                  <span class="labs-square">TATA<br />1mg</span>
+                  <span>Tata 1mg Labs</span>
+                </div>
+                <span class="safe-badge">SAFE</span>
+              </div>
+              <div class="lab-price-row">
+                <span class="price-now">&#8377;449</span>
+                <span class="price-mrp">&#8377;900</span>
+                <span class="discount-pill">50% off</span>
+              </div>
+            </article>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 11. SUPER SAVING DEALS ==================== -->
+    <section id="super-saving" class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Super saving deals</h2>
+            <span class="title-underline"></span>
+          </div>
+          <a href="#all-super-saving" class="btn-see-all">See all <span>&#10095;</span></a>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row product-row">
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="26" y="18" width="58" height="86" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+                  <rect x="38" y="8" width="34" height="12" rx="3" fill="#b45309" />
+                  <rect x="34" y="42" width="42" height="36" rx="4" fill="#fff" />
+                  <text x="55" y="60" text-anchor="middle" fill="#b45309" font-size="9" font-weight="800">1mg</text>
+                  <text x="55" y="71" text-anchor="middle" fill="#414752" font-size="7" font-weight="600">D3+K2</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Tata 1mg Vitamin D3 + K2 Softgel Capsules</h3>
+              <p class="product-pack">bottle of 60 softgel capsules</p>
+              <div class="product-rating">
+                <span class="stars" aria-label="4.5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">4.5</span>
+                <span class="rating-count">(842)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;299</span>
+                <span class="p-mrp">&#8377;595</span>
+                <span class="p-off">50% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="30" y="22" width="50" height="82" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2" />
+                  <rect x="38" y="10" width="34" height="12" rx="3" fill="#15803d" />
+                  <rect x="36" y="44" width="38" height="32" rx="4" fill="#fff" />
+                  <text x="55" y="64" text-anchor="middle" fill="#15803d" font-size="8" font-weight="800">CHYAWAN</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Dabur Chyawanprash Awaleha | 3X Immunity Action</h3>
+              <p class="product-pack">jar of 950 gm Paste</p>
+              <div class="product-rating">
+                <span class="stars" aria-label="4.6 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.6</span>
+                <span class="rating-count">(1420)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;359</span>
+                <span class="p-mrp">&#8377;440</span>
+                <span class="p-off">18% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="20" y="24" width="70" height="80" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2" />
+                  <rect x="30" y="36" width="50" height="24" rx="4" fill="#fff" />
+                  <text x="55" y="52" text-anchor="middle" fill="#0284c7" font-size="10" font-weight="800">ORS</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Electral Powder for Oral Rehydration | WHO Formula</h3>
+              <p class="product-pack">packet of 21.8 gm Powder</p>
+              <div class="product-rating">
+                <span class="stars" aria-label="4.8 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.8</span>
+                <span class="rating-count">(2150)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;19</span>
+                <span class="p-mrp">&#8377;23</span>
+                <span class="p-off">17% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="26" y="20" width="58" height="84" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2" />
+                  <rect x="38" y="10" width="34" height="10" rx="3" fill="#4c1d95" />
+                  <rect x="34" y="42" width="42" height="36" rx="4" fill="#fff" />
+                  <text x="55" y="64" text-anchor="middle" fill="#6d28d9" font-size="8.5" font-weight="800">OMEGA-3</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Tata 1mg Salmon Omega 3 Fish Oil 1000mg Capsule</h3>
+              <p class="product-pack">bottle of 60 capsules</p>
+              <div class="product-rating">
+                <span class="stars" aria-label="4.4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">4.4</span>
+                <span class="rating-count">(965)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>10pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;449</span>
+                <span class="p-mrp">&#8377;995</span>
+                <span class="p-off">55% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="24" y="24" width="62" height="80" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2" />
+                  <rect x="32" y="34" width="46" height="24" rx="3" fill="#0f172a" />
+                  <text x="55" y="50" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700">98.6</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Dr. Morepen GlucoOne BG-03 Glucometer with 25 Strips</h3>
+              <p class="product-pack">box of 1 Unit</p>
+              <div class="product-rating">
+                <span class="stars" aria-label="4.3 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">4.3</span>
+                <span class="rating-count">(612)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;579</span>
+                <span class="p-mrp">&#8377;1199</span>
+                <span class="p-off">52% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="32" y="18" width="46" height="86" rx="8" fill="#ffe4e6" stroke="#e11d48" stroke-width="2" />
+                  <rect x="40" y="10" width="30" height="10" rx="2" fill="#e11d48" />
+                  <text x="55" y="64" text-anchor="middle" fill="#be123c" font-size="9" font-weight="800">B12</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Tata 1mg Multivitamin Supreme with Zinc &amp; Ginseng</h3>
+              <p class="product-pack">bottle of 60 tablets</p>
+              <div class="product-rating">
+                <span class="stars" aria-label="4.5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">4.5</span>
+                <span class="rating-count">(1184)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;349</span>
+                <span class="p-mrp">&#8377;795</span>
+                <span class="p-off">56% off</span>
+              </div>
+            </article>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 12. SKIN CARE PRODUCTS ==================== -->
+    <section class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Skin care products</h2>
+            <span class="title-underline"></span>
+          </div>
+          <a href="#all-skincare" class="btn-see-all">See all <span>&#10095;</span></a>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row product-row">
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="34" y="24" width="42" height="80" rx="8" fill="#0f766e" />
+                  <rect x="46" y="10" width="18" height="14" rx="2" fill="#1e293b" />
+                  <rect x="40" y="42" width="30" height="44" rx="3" fill="#fefce8" />
+                  <text x="55" y="64" text-anchor="middle" fill="#0f766e" font-size="8" font-weight="800">PILGRIM</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Pilgrim Australian Tea Tree &amp; Salicylic Acid No-Drying Wash</h3>
+              <p class="product-pack">pump bottle of 200 ml Shampoo</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">3.9</span>
+                <span class="rating-count">(133)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;327</span>
+                <span class="p-mrp">&#8377;399</span>
+                <span class="p-off">18% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="30" y="22" width="50" height="82" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+                  <rect x="42" y="10" width="26" height="12" rx="3" fill="#2563eb" />
+                  <rect x="38" y="44" width="34" height="34" rx="4" fill="#2563eb" />
+                  <text x="55" y="64" text-anchor="middle" fill="#ffffff" font-size="7.5" font-weight="800">ACTIVE</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Head &amp; Shoulders Active Protect 2 in 1 Anti-Dandruff</h3>
+              <p class="product-pack">bottle of 180 ml Shampoo</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">4.3</span>
+                <span class="rating-count">(118)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;235</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="24" y="22" width="40" height="82" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5" />
+                  <rect x="56" y="36" width="30" height="68" rx="6" fill="#18181b" />
+                  <rect x="64" y="20" width="14" height="16" rx="2" fill="#3f3f46" />
+                  <rect x="60" y="54" width="22" height="32" rx="2" fill="#ffffff" />
+                </svg>
+              </div>
+              <h3 class="product-title">Minimalist 18% Hair Growth Actives Hair Serum</h3>
+              <p class="product-pack">bottle of 30 ml Serum</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">4.1</span>
+                <span class="rating-count">(84)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>10pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;719</span>
+                <span class="p-mrp">&#8377;799</span>
+                <span class="p-off">10% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="30" y="20" width="50" height="84" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+                  <rect x="42" y="10" width="26" height="10" rx="3" fill="#0284c7" />
+                  <rect x="36" y="42" width="38" height="36" rx="4" fill="#e0f2fe" />
+                  <text x="55" y="63" text-anchor="middle" fill="#0369a1" font-size="8" font-weight="800">Cetaphil</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Cetaphil Gentle Skin Cleanser Hydrating Face Wash</h3>
+              <p class="product-pack">bottle of 250 ml Cleanser</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.7</span>
+                <span class="rating-count">(3240)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;589</span>
+                <span class="p-mrp">&#8377;699</span>
+                <span class="p-off">16% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="32" y="22" width="46" height="82" rx="8" fill="#fef9c3" stroke="#eab308" stroke-width="2" />
+                  <rect x="40" y="10" width="30" height="12" rx="3" fill="#ca8a04" />
+                  <text x="55" y="66" text-anchor="middle" fill="#854d0e" font-size="8.5" font-weight="800">SPF 50</text>
+                </svg>
+              </div>
+              <h3 class="product-title">La Shield Fisico Matte Sunscreen Gel SPF 50+ PA+++</h3>
+              <p class="product-pack">tube of 50 gm Gel</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">4.5</span>
+                <span class="rating-count">(790)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;598</span>
+                <span class="p-mrp">&#8377;710</span>
+                <span class="p-off">16% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="30" y="26" width="50" height="78" rx="12" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2" />
+                  <rect x="42" y="14" width="26" height="12" rx="3" fill="#312e81" />
+                  <text x="55" y="68" text-anchor="middle" fill="#312e81" font-size="8.5" font-weight="800">CeraVe</text>
+                </svg>
+              </div>
+              <h3 class="product-title">CeraVe Moisturising Lotion for Dry to Very Dry Skin</h3>
+              <p class="product-pack">bottle of 236 ml Lotion</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.8</span>
+                <span class="rating-count">(542)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>10pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;975</span>
+                <span class="p-mrp">&#8377;1150</span>
+                <span class="p-off">15% off</span>
+              </div>
+            </article>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 13. TRENDING NOW ==================== -->
+    <section class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Trending now</h2>
+            <span class="title-underline"></span>
+          </div>
+          <a href="#all-trending" class="btn-see-all">See all <span>&#10095;</span></a>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row product-row">
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="34" y="16" width="42" height="88" rx="6" fill="#f97316" />
+                  <rect x="38" y="34" width="34" height="34" rx="4" fill="#fff" />
+                  <text x="55" y="54" text-anchor="middle" fill="#ea580c" font-size="8.5" font-weight="800">VOLINI</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Volini Pain Relief Spray for Back, Joint &amp; Neck Pain</h3>
+              <p class="product-pack">bottle of 100 gm Spray</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.6</span>
+                <span class="rating-count">(1890)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;299</span>
+                <span class="p-mrp">&#8377;360</span>
+                <span class="p-off">17% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="26" y="24" width="58" height="80" rx="8" fill="#fef08a" stroke="#ca8a04" stroke-width="2" />
+                  <text x="55" y="64" text-anchor="middle" fill="#854d0e" font-size="9" font-weight="800">SUPRADYN</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Supradyn Daily Multivitamin with Essential Zinc &amp; Minerals</h3>
+              <p class="product-pack">strip of 15 tablets</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.7</span>
+                <span class="rating-count">(4102)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;58</span>
+                <span class="p-mrp">&#8377;65</span>
+                <span class="p-off">11% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="30" y="22" width="50" height="82" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+                  <text x="55" y="64" text-anchor="middle" fill="#1d4ed8" font-size="9" font-weight="800">SHELCAL</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Shelcal 500 Calcium &amp; Vitamin D3 Tablet</h3>
+              <p class="product-pack">strip of 15 tablets</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.7</span>
+                <span class="rating-count">(3120)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;132</span>
+                <span class="p-mrp">&#8377;158</span>
+                <span class="p-off">16% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="30" y="20" width="50" height="84" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+                  <text x="55" y="64" text-anchor="middle" fill="#15803d" font-size="8.5" font-weight="800">LIV.52</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Himalaya Liv.52 DS Liver Support Tablets</h3>
+              <p class="product-pack">bottle of 60 tablets</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.6</span>
+                <span class="rating-count">(2780)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;176</span>
+                <span class="p-mrp">&#8377;210</span>
+                <span class="p-off">16% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="28" y="20" width="54" height="84" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="2" />
+                  <text x="55" y="64" text-anchor="middle" fill="#9f1239" font-size="8.5" font-weight="800">HONITUS</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Dabur Honitus Cough Syrup | Fast Relief Without Drowsiness</h3>
+              <p class="product-pack">bottle of 100 ml Syrup</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                <span class="rating-score">4.5</span>
+                <span class="rating-count">(1512)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;104</span>
+                <span class="p-mrp">&#8377;120</span>
+                <span class="p-off">13% off</span>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="product-img-box">
+                <svg viewBox="0 0 110 120" width="94" height="104" aria-hidden="true">
+                  <rect x="26" y="22" width="58" height="82" rx="10" fill="#fae8ff" stroke="#9333ea" stroke-width="2" />
+                  <text x="55" y="64" text-anchor="middle" fill="#6b21a8" font-size="8.5" font-weight="800">NEUROBION</text>
+                </svg>
+              </div>
+              <h3 class="product-title">Neurobion Forte Vitamin B Complex Nerve Care Tablet</h3>
+              <p class="product-pack">strip of 30 tablets</p>
+              <div class="product-rating">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="rating-score">4.7</span>
+                <span class="rating-count">(3840)</span>
+              </div>
+              <p class="delivery-eta">Get by <strong>5pm, Today</strong></p>
+              <div class="product-price-row">
+                <span class="p-price">&#8377;38</span>
+                <span class="p-mrp">&#8377;43</span>
+                <span class="p-off">12% off</span>
+              </div>
+            </article>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 14. AYURVEDA SECTION ==================== -->
+    <section id="ayurveda" class="catalog-section">
+      <div class="page-container container-fluid">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <h2>Ayurveda</h2>
+            <span class="title-underline"></span>
+          </div>
+          <a href="#all-ayurveda" class="btn-see-all">See all <span>&#10095;</span></a>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="scroll-row ayurveda-row">
+            <article class="ayurveda-card">
+              <div class="ayurveda-thumb">
+                <svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true">
+                  <rect width="120" height="120" rx="8" fill="#fef3c7" />
+                  <circle cx="42" cy="52" r="14" fill="#eab308" />
+                  <circle cx="72" cy="48" r="14" fill="#ca8a04" />
+                  <circle cx="56" cy="76" r="14" fill="#fde047" />
+                  <circle cx="82" cy="74" r="12" fill="#eab308" />
+                </svg>
+              </div>
+              <h3 class="ayurveda-title">Soybean</h3>
+              <p class="ayurveda-desc">Soybean, commonly known as Soy, is a leguminous crop that contains high amounts of be...</p>
+            </article>
+
+            <article class="ayurveda-card">
+              <div class="ayurveda-thumb">
+                <svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true">
+                  <rect width="120" height="120" rx="8" fill="#ecfdf5" />
+                  <path d="M40 78 C36 48, 56 32, 74 44 C82 60, 62 84, 40 78 Z" fill="#16a34a" />
+                  <circle cx="76" cy="78" r="10" fill="#84cc16" />
+                </svg>
+              </div>
+              <h3 class="ayurveda-title">Giloy Ghan Vati</h3>
+              <p class="ayurveda-desc">Giloy Ghan Vati is an Ayurvedic formulation that is prepared from the extract of Gilo...</p>
+            </article>
+
+            <article class="ayurveda-card">
+              <div class="ayurveda-thumb">
+                <svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true">
+                  <rect width="120" height="120" rx="8" fill="#f5ebe0" />
+                  <circle cx="46" cy="58" r="18" fill="#78350f" />
+                  <circle cx="74" cy="64" r="16" fill="#92400e" />
+                </svg>
+              </div>
+              <h3 class="ayurveda-title">Reetha</h3>
+              <p class="ayurveda-desc">Reetha or Soapnuts is also called as Arishtak in Ayurveda and “Soap nut tree” in Indi...</p>
+            </article>
+
+            <article class="ayurveda-card">
+              <div class="ayurveda-thumb">
+                <svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true">
+                  <rect width="120" height="120" rx="8" fill="#ffe4e6" />
+                  <circle cx="60" cy="62" r="28" fill="#be123c" />
+                  <circle cx="52" cy="56" r="5" fill="#fecdd3" />
+                  <circle cx="66" cy="58" r="5" fill="#fecdd3" />
+                  <circle cx="58" cy="70" r="5" fill="#fecdd3" />
+                </svg>
+              </div>
+              <h3 class="ayurveda-title">Pomegranate</h3>
+              <p class="ayurveda-desc">Pomegranate is a treasure of nutrients, known as “Dadima” in Ayurveda, that has been ...</p>
+            </article>
+
+            <article class="ayurveda-card">
+              <div class="ayurveda-thumb">
+                <svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true">
+                  <rect width="120" height="120" rx="8" fill="#f0fdf4" />
+                  <ellipse cx="60" cy="64" rx="28" ry="18" fill="#15803d" />
+                  <circle cx="48" cy="60" r="7" fill="#a16207" />
+                  <circle cx="66" cy="64" r="7" fill="#854d0e" />
+                </svg>
+              </div>
+              <h3 class="ayurveda-title">Chitrakadi Vati</h3>
+              <p class="ayurveda-desc">Chitrakadi Vati is a popular herbal formulation used in the Ayurveda system of medici...</p>
+            </article>
+
+            <article class="ayurveda-card">
+              <div class="ayurveda-thumb">
+                <svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true">
+                  <rect width="120" height="120" rx="8" fill="#fef2f2" />
+                  <rect x="44" y="28" width="32" height="64" rx="6" fill="#7f1d1d" />
+                  <rect x="50" y="20" width="20" height="8" rx="2" fill="#d97706" />
+                </svg>
+              </div>
+              <h3 class="ayurveda-title">Khadirarishta</h3>
+              <p class="ayurveda-desc">Khadirarishta also known as Khadirarishtam is a polyherbal ayurvedic formulation. It ...</p>
+            </article>
+          </div>
+          <span class="carousel-fade-right" aria-hidden="true"></span>
+          <span class="carousel-arrow-decor" aria-hidden="true">&#10095;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 15. STATS SECTION ==================== -->
+    <section class="stats-section" aria-label="Platform Statistics">
+      <div class="page-container container-fluid">
+        <h2 class="stats-heading">India’s largest healthcare platform</h2>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-text">
+              <span class="stat-value">260m+</span>
+              <span class="stat-label">Visitors</span>
+            </div>
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="46" height="46">
+                <circle cx="18" cy="18" r="7" fill="#166534" />
+                <path d="M6 38 C6 28, 30 28, 30 38 Z" fill="#166534" />
+                <rect x="28" y="26" width="5" height="12" rx="1" fill="#4ade80" />
+                <rect x="35" y="20" width="5" height="18" rx="1" fill="#22c55e" />
+                <rect x="42" y="14" width="5" height="24" rx="1" fill="#15803d" />
+                <path d="M26 18 L36 10 L44 6" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-text">
+              <span class="stat-value">31m+</span>
+              <span class="stat-label">Orders Delivered</span>
+            </div>
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="46" height="46">
+                <path d="M16 16 C16 8, 32 8, 32 16" fill="none" stroke="#60a5fa" stroke-width="3" />
+                <rect x="10" y="16" width="28" height="24" rx="4" fill="#3b82f6" />
+                <rect x="14" y="22" width="12" height="14" rx="2" fill="#1e3a8a" />
+                <path d="M20 26 v6 M17 29 h6" stroke="#fff" stroke-width="2" stroke-linecap="round" />
+                <rect x="30" y="20" width="6" height="16" rx="3" fill="#e0f2fe" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="stat-card stat-card-center">
+            <div class="stat-text">
+              <span class="stat-value">1800+</span>
+              <span class="stat-label">Cities</span>
+            </div>
+            <div class="stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="46" height="46">
+                <rect x="8" y="18" width="16" height="22" rx="1.5" fill="#be185d" />
+                <rect x="24" y="10" width="16" height="30" rx="1.5" fill="#f9a8d4" />
+                <rect x="12" y="22" width="3" height="3" fill="#fff" />
+                <rect x="17" y="22" width="3" height="3" fill="#fff" />
+                <rect x="12" y="28" width="3" height="3" fill="#fff" />
+                <rect x="17" y="28" width="3" height="3" fill="#fff" />
+                <rect x="28" y="15" width="8" height="4" fill="#fbcfe8" />
+                <rect x="28" y="22" width="8" height="4" fill="#fbcfe8" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 16. SITE FOOTER ==================== -->
+  <footer class="site-footer">
+    <!-- Footer Links & App Download -->
+    <div class="footer-main">
+      <div class="page-container container-fluid footer-columns">
+        <div class="footer-col">
+          <h3>Know Us</h3>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#press">Press Coverage</a></li>
+            <li><a href="#careers">Careers</a></li>
+            <li><a href="#partner">Business Partnership</a></li>
+            <li><a href="#health-partner">Become a Health Partner</a></li>
+            <li><a href="#corporate-governance">Corporate Governance</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Policies</h3>
+          <ul>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#terms">Terms and Conditions</a></li>
+            <li><a href="#editorial">Editorial Policy</a></li>
+            <li><a href="#return">Return Policy</a></li>
+            <li><a href="#ip">IP Policy</a></li>
+            <li><a href="#grievance">Grievance Redressal Policy</a></li>
+            <li><a href="#fake-jobs">Fake Jobs and Fraud Disclaimer</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Our Services</h3>
+          <ul>
+            <li><a href="#order-medicines">Order Medicines</a></li>
+            <li><a href="#book-lab-tests">Book Lab Tests</a></li>
+            <li><a href="#consult-doctor">Consult a Doctor</a></li>
+            <li><a href="#ayurveda-articles">Ayurveda Articles</a></li>
+            <li><a href="#hindi-articles">Hindi Articles</a></li>
+            <li><a href="#care-plan">Care Plan</a></li>
+            <li><a href="#nabh">NABH</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <p class="connect-subtitle">Social Links</p>
+          <div class="social-row">
+            <a href="#facebook" class="social-icon" aria-label="Facebook">f</a>
+            <a href="#instagram" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="2.5" width="11" height="11" rx="3" /><circle cx="8" cy="8" r="2.6" /><circle cx="11.3" cy="4.7" r="0.7" fill="currentColor" /></svg>
+            </a>
+            <a href="#x" class="social-icon" aria-label="X">X</a>
+            <a href="#youtube" class="social-icon" aria-label="YouTube">&#9654;</a>
+            <a href="#linkedin" class="social-icon" aria-label="LinkedIn">in</a>
+            <a href="#medium" class="social-icon" aria-label="Medium">M</a>
+          </div>
+          <p class="app-sms-label">Want daily dose of health?</p>
+          <a href="#signup-newsletter" class="btn-signup-footer">SIGN UP</a>
+        </div>
+
+        <div class="footer-col footer-app-col">
+          <h3>Download the Tata 1mg app</h3>
+          <div class="app-badges">
+            <a href="#google-play" class="store-badge" aria-label="Get it on Google Play">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                <path d="M3 2.5 14 12 3 21.5Z" fill="#34d399" />
+                <path d="M14 12 18.5 8.5 5 2.2Z" fill="#38bdf8" />
+                <path d="M14 12 5 21.8 18.5 15.5Z" fill="#f87171" />
+                <path d="M18.5 8.5 21 10.2 C22.2 11 22.2 13 21 13.8 L18.5 15.5 14 12Z" fill="#fbbf24" />
+              </svg>
+              <span><small>GET IT ON</small><strong>Google Play</strong></span>
+            </a>
+
+            <a href="#app-store" class="store-badge" aria-label="Download on the App Store">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="#ffffff" aria-hidden="true">
+                <path d="M16.5 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.4-.1-2.8.9-3.5.9-.8 0-1.9-.8-3.1-.8-1.6 0-3 .9-3.8 2.3-1.7 2.9-.4 7.1 1.2 9.4.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.8 3.1-.8 1.4 0 1.8.8 3.1.8 1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1-.1-2.7-1.1-2.7-3.7ZM14.2 5.9c.7-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3Z" />
+              </svg>
+              <span><small>Download on the</small><strong>App Store</strong></span>
+            </a>
+          </div>
+          <form class="sms-link-form" action="#send-link">
+            <input type="tel" placeholder="Enter Phone Number" aria-label="Phone number for app link" />
+            <button type="submit">Send Link</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust Pillars -->
+    <div class="footer-pillars">
+      <div class="page-container container-fluid pillars-grid">
+        <div class="pillar-item">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#208376" stroke-width="2">
+              <path d="M24 5 8 11v12c0 10.2 6.8 17.5 16 20 9.2-2.5 16-9.8 16-20V11L24 5Z" fill="#f0fdf4" />
+              <path d="m17 24 5 5 10-10" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" />
+            </svg>
+          </div>
+          <div>
+            <h4>Reliable</h4>
+            <p>All products displayed on Tata 1mg are procured from verified and licensed pharmacies. All labs listed on the platform are accredited.</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#414752" stroke-width="2">
+              <rect x="11" y="21" width="26" height="20" rx="4" fill="#f1f5f9" />
+              <path d="M16 21v-6a8 8 0 1 1 16 0v6" />
+              <circle cx="24" cy="31" r="2.5" fill="#ff6f61" stroke="none" />
+            </svg>
+          </div>
+          <div>
+            <h4>Secure</h4>
+            <p>Tata 1mg uses Secure Sockets Layer (SSL) 128-bit encryption and is Payment Card Industry Data Security Standard (PCI DSS) compliant.</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#d97706" stroke-width="2">
+              <rect x="8" y="14" width="32" height="22" rx="4" fill="#fef7ef" />
+              <circle cx="31" cy="25" r="4" fill="#fbbf24" stroke="none" />
+              <path d="M14 21h10M14 28h7" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <h4>Affordable</h4>
+            <p>Find affordable medicine substitutes, save up to 50% on health products, up to 80% off on lab tests and free doctor consultations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certifications & LegitScript -->
+    <div class="footer-certifications">
+      <div class="page-container container-fluid cert-inner">
+        <div class="cert-badges" aria-label="ISO 27001 and UKAS Certified">
+          <div class="cert-box">
+            <svg viewBox="0 0 70 60" width="60" height="52" aria-hidden="true">
+              <circle cx="35" cy="30" r="24" fill="none" stroke="#181a1f" stroke-width="3" />
+              <circle cx="35" cy="30" r="16" fill="#f1f5f9" stroke="#181a1f" stroke-width="1.5" />
+              <text x="35" y="34" text-anchor="middle" fill="#181a1f" font-size="11" font-weight="800" font-family="Figtree, sans-serif">URS</text>
+              <text x="35" y="51" text-anchor="middle" fill="#181a1f" font-size="6" font-weight="700">ISO 27001</text>
+            </svg>
+          </div>
+          <div class="cert-box">
+            <svg viewBox="0 0 64 60" width="54" height="52" aria-hidden="true">
+              <rect x="10" y="8" width="44" height="36" fill="none" stroke="#181a1f" stroke-width="1.5" />
+              <path d="m24 26 6 6 12-12" fill="none" stroke="#181a1f" stroke-width="2.5" />
+              <text x="32" y="53" text-anchor="middle" fill="#181a1f" font-size="8" font-weight="800">UKAS</text>
+            </svg>
+          </div>
+        </div>
+        <p class="cert-caption">India's only LegitScript and ISO/ IEC 27001:2022 certified online healthcare platform</p>
+      </div>
+    </div>
+
+    <!-- Collapsible SEO Accordion (Pure HTML <details>) -->
+    <div class="footer-seo-wrap">
+      <div class="page-container container-fluid">
+        <details class="seo-accordion">
+          <summary>
+            <span>Know more about Tata 1mg</span>
+            <span class="seo-chevron" aria-hidden="true">&#8964;</span>
+          </summary>
+          <div class="seo-content">
+            <h4>Access medical and health information</h4>
+            <p>Tata 1mg provides you with medical information which is curated, written and verified by experts, accurate and trustworthy. Our experts create high-quality content about medicines, diseases, lab investigations, Over-The-Counter (OTC) health products, Ayurvedic herbs/ingredients, and alternative remedies.</p>
+
+            <h4>Order medicines online</h4>
+            <p>Get free medicine home delivery in over 1800 cities across India. You can order prescription medicines as well as OTC healthcare essentials conveniently from your home.</p>
+
+            <h4>Book lab tests</h4>
+            <p>Book any lab tests and preventive health checkup packages from certified labs and get tested from the comfort of your home with free sample collection.</p>
+
+            <h4>Consult a doctor online</h4>
+            <p>Got a health query? Consult doctors online from the comfort of your home for free across 20+ specialties.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- Copyright & Payment Partners -->
+    <div class="footer-bottom">
+      <div class="page-container container-fluid">
+        <p class="copyright-text">
+          &copy; 2026 Tata 1mg. All rights reserved. All medicines are dispensed in compliance with the Drugs and Cosmetics Act, 1940 and Drugs and Cosmetics Rules, 1945. We do not process requests for Schedule X and habit forming drugs.
+        </p>
+
+        <div class="payment-partners">
+          <span class="payment-label">Our payment partners</span>
+          <div class="payment-logos" aria-label="Accepted payment methods">
+            <span class="pay-badge pay-visa">VISA</span>
+            <span class="pay-badge pay-mc"><i class="mc-red"></i><i class="mc-amber"></i></span>
+            <span class="pay-badge pay-amex">AMEX</span>
+            <span class="pay-badge pay-rupay">RuPay</span>
+            <span class="pay-badge pay-paytm">Paytm</span>
+            <span class="pay-badge pay-amazon">amazon pay</span>
+            <span class="pay-badge pay-gpay">G Pay</span>
+            <span class="pay-badge pay-mobi">MobiKwik</span>
+            <span class="pay-badge pay-free">Freecharge</span>
+            <span class="pay-badge pay-phonepe">PhonePe</span>
+            <span class="pay-badge pay-simpl">Simpl</span>
+            <span class="pay-badge pay-airtel">airtel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 17. STICKY BOTTOM CALLBACK BAR ==================== -->
+  <aside class="sticky-callback-bar" aria-label="Order Medicines on Call">
+    <div class="page-container sticky-callback-inner">
+      <div class="callback-copy">
+        <strong>Order Medicines on Call</strong>
+        <span>Call us at <a href="tel:18002122323">1800-212-2323</a> or get a call back</span>
+      </div>
+      <form class="callback-form" action="#callback">
+        <div class="phone-input-wrap">
+          <span class="flag-india" aria-hidden="true"></span>
+          <span class="country-code">+91</span>
+          <input type="tel" placeholder="Enter Phone Number" aria-label="Enter Phone Number" />
+        </div>
+        <button type="submit" class="btn-callback">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" />
+          </svg>
+          <span>Get a Call to Order Medicines</span>
+        </button>
+      </form>
+      <label for="close-callback-bar" class="callback-close" aria-label="Close callback bar">&times;</label>
+    </div>
+  </aside>
 </body>
 </html>
